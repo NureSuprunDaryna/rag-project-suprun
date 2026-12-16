@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environment
+.venv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Local models
+models/
+
+# Generated vector indexes
+*.faiss
+
+# Temporary files
+*.tmp
+~$*

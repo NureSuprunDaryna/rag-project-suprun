@@ -1,0 +1,42 @@
+{
+  "data": {
+    "sources": [
+      {
+        "name": "Arts & Crafts Stack Exchange",
+        "site": "crafts",
+        "max_documents": 999
+      },
+      {
+        "name": "English Wikipedia",
+        "articles": [
+          "Transfer printing"
+        ]
+      }
+    ],
+    "target_documents": 1000,
+    "language": "en",
+    "format": "jsonl"
+  },
+  "embedding": {
+    "model": "intfloat/multilingual-e5-small",
+    "dimension": 384,
+    "normalize": true,
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: "
+  },
+  "vector_store": {
+    "type": "faiss",
+    "index": "IndexFlatIP"
+  },
+  "retrieval": {
+    "top_k": 5
+  },
+  "generation": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b",
+    "language": "uk"
+  },
+  "interface": {
+    "type": "cli"
+  }
+}
