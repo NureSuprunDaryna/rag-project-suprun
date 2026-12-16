@@ -26,6 +26,10 @@ Generation (RAG), який поєднує семантичний пошук
 необхідні матеріали, послідовність виконання робіт
 та посилання на джерела інформації.
 
+## Архітектура системи
+
+![Архітектура RAG-системи](reports/lab-1/architecture.drawio.svg)
+
 ## Структура проєкту
 
 | Каталог | Призначення |
@@ -48,7 +52,7 @@ Generation (RAG), який поєднує семантичний пошук
 ### 2. Клонування репозиторію
 
 ```bash
-git clone https://github.com/USERNAME/rag-project-suprun.git
+git clone https://github.com/NureSuprunDaryna/rag-project-suprun.git
 cd rag-project-suprun
 ```
 
